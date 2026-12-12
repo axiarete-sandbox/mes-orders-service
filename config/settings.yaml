@@ -1,0 +1,6 @@
+# deployed settings (demo)
+db:
+  host: mes-db-02.fab.internal
+  pool_min: 5
+  pool_max: 20
+  statement_timeout_ms: 5000
