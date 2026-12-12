@@ -2,5 +2,5 @@
 db:
   host: mes-db-02.fab.internal
   pool_min: 5
-  pool_max: 20
+  pool_max: 200
   statement_timeout_ms: 5000
